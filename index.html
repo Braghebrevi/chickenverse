@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chickenverse</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="icon" href="resources/stondino.svg">
+</head>
+
+
+<body onload=randomizeAll();>
+
+    <div id="sidebar">
+        <div class="sidebar-header">
+            <div id="undo-btn" class="history-arrow disabled" onclick="undo()">←</div>
+            <h1 id="demtitle">Chickenverse</h1>
+            <div id="redo-btn" class="history-arrow disabled" onclick="redo()">→</div>
+            <!-- <div id="theme-switch" title="Toggle Dark Mode">◑</div> -->
+        </div>
+
+        <div class="accordion-item open">
+            <div class="accordion-header conrandom">
+                <span class="arrow">▼</span> Node
+                <span class="randomizer" id="randonodo"><span class="makewhite">🌀</span></span>
+            </div>
+            <div class="accordion-content">
+
+                <div id="node-grid-wrapper">
+                    <div class="shifter up" onclick="applyTransform('ipv')">↑</div>
+                    <div class="shifter down" onclick="applyTransform('inv')">↓</div>
+                    <div class="shifter left" onclick="applyTransform('inh')">←</div>
+                    <div class="shifter right" onclick="applyTransform('iph')">→</div>
+
+                    <div id="node-grid" class="bin">
+                        </div>
+                </div>
+
+                <div class="node-transforms">
+                     <button class="t-btn" onclick="applyTransform('turnclock')" title="Rotate 90°">     <img src="resources/controls/f1.svg" alt="R90"></button>
+                     <button class="t-btn" onclick="applyTransform('fd1')" title="Diag 1">               <img src="resources/controls/f2.svg" alt="D1"></button>
+                     <button class="t-btn" onclick="applyTransform('mirH')" title="Mirror H">            <img src="resources/controls/f3.svg" alt="MH"></button>
+                     <button class="t-btn" onclick="applyTransform('neg')" title="Invert">               <img src="resources/controls/f4.svg" alt="NEG"></button>
+                     <button class="t-btn" onclick="applyTransform('mirV')" title="Mirror V">            <img src="resources/controls/f5.svg" alt="MV"></button>
+                     <button class="t-btn" onclick="applyTransform('fd2')" title="Diag 2">               <img src="resources/controls/f6.svg" alt="D2"></button>
+                     <button class="t-btn" onclick="applyTransform('turnanticlock')" title="Rotate -90°"><img src="resources/controls/f7.svg" alt="R-90"></button>
+                </div>
+
+                <div class="input-group-red">
+                    <label>Chicken</label>
+                    <input type="number" id="chicken-input" min="0" max="65535" value="20338">
+                </div>
+
+                <div id="binary-strip"></div>
+
+            </div>
+        </div>
+
+        <div class="accordion-item open">
+            <div class="accordion-header conrandom">
+                <span class="arrow">▼</span> Composition
+                <span class="randomizer" id="randocanon"><span class="makewhite">🌀</span></span>
+            </div>
+            <div class="accordion-content">
+                <div id="canon-list">
+                    </div>
+                <button id="add-canon-btn" class="full-width-btn">+ Add Canon</button>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span class="arrow">▼</span> Output
+            </div>
+            <div class="accordion-content">
+                <div class="output-controls">
+                    <button class="full-width-btn" onclick="copyToClipboard()">📋 Copy String</button>
+                    <button class="full-width-btn" onclick="simplePNG()">📷 Save Pattern PNG</button>
+                    <button class="full-width-btn red-btn" onclick="generateChicken()">🐓 Save as Chicken</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header">
+                <span class="arrow">▼</span> Evolution
+            </div>
+            <div class="accordion-content">
+                <div class="placeholder">
+                    <p>Cellular Automata tools coming soon...</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="viewport">
+        <div id="canvas-container">
+            <div id="chicken-coop" class="bin">
+                </div>
+        </div>
+        
+        <div id="zoom-controls">
+            <button onclick="adjustZoom(0.1)">+</button>
+            <span id="zoom-level">100%</span>
+            <button onclick="adjustZoom(-0.1)">-</button>
+        </div>
+    </div>
+
+    <script src="engine.js"></script>
+    <script src="chickenp5.js"></script>
+    <script src="p5.min.js"></script>
+</body>
+</html>

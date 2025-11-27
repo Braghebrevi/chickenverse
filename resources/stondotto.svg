@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" width="306.768" height="306.768" viewBox="0 0 306.768 306.768">
+  <g id="c" data-name="Layer 2">
+    <rect width="306.768" height="306.768" rx="73.867" ry="73.867" fill="#fff"/>
+    <rect y="76.692" width="76.692" height="76.692" transform="translate(76.692 230.076) rotate(180)" fill="red"/>
+    <rect x="76.692" y="76.692" width="76.692" height="76.692"/>
+    <rect x="153.384" y="76.692" width="76.692" height="76.692"/>
+    <rect x="230.076" y="76.692" width="76.692" height="76.692"/>
+    <rect x="76.692" y="153.384" width="76.692" height="76.692"/>
+    <rect x="153.384" y="153.384" width="76.692" height="76.692"/>
+    <rect x="230.076" y="153.384" width="76.692" height="76.692"/>
+    <rect x="153.384" y="230.076" width="76.692" height="76.692"/>
+    <rect x="76.692" width="76.692" height="76.692" transform="translate(230.076 76.692) rotate(180)"/>
+  </g>
+</svg>

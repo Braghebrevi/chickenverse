@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 28.3 28.3">
+  <!-- Generator: Adobe Illustrator 29.5.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 137)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        fill: red;
+      }
+    </style>
+  </defs>
+  <g id="c">
+    <rect class="st0" y="0" width="28.3" height="28.3" transform="translate(28.3 0) rotate(90)"/>
+    <path class="st1" d="M3.9,3.8h20.7v20.7H3.9V3.8h0ZM5.8,5.8v16.8L22.6,5.8H5.8Z"/>
+  </g>
+</svg>
